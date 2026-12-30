@@ -1,6 +1,6 @@
 ### QuietDoer
 
-Build fast, test quietly. Small tools & live experiments.
+Build fast, test quietly.
 
 #### Projects
 - **[claude-worker-ui](https://github.com/quietdoer/claude-worker-ui)** — Antigravity plugin to delegate coding tasks to local Claude Code CLI workers on your own Claude subscription, with a live Claude-styled panel inside the app.
