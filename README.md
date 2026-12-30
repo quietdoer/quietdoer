@@ -1,0 +1,10 @@
+### Quietdoer
+
+Building small, local-first tools for AI-assisted coding workflows.
+
+#### Projects
+- **[claude-worker-ui](https://github.com/quietdoer/claude-worker-ui)** — Antigravity plugin to delegate coding tasks to local Claude Code CLI workers on your own Claude subscription, with a live Claude-styled panel inside the app.
+
+---
+
+<sub>Contact: `quietdoerhq@gmail.com`</sub>
